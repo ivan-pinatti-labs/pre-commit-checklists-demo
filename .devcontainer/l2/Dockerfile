@@ -12,6 +12,6 @@
 # HashiCorp, enabled by a source line here), then the tool's official
 # container image. Nothing pins a package version: the digest fixes what this
 # builds on, and apt resolves the current security fixes on top.
-ARG L2_IMAGE=ghcr.io/ivan-pinatti-labs/airlock-l2@sha256:1baeb4b4e13a80d9543456203509bd8e8a37dcdb3cc45bf631e0a0d72f237bbb
+ARG L2_IMAGE=ghcr.io/ivan-pinatti-labs/airlock-l2@sha256:9a52ec39b1e799da0878b8057feb6fadee50a791260664b00a6a5833b1b511cc
 # hadolint ignore=DL3006
 FROM ${L2_IMAGE}
