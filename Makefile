@@ -68,7 +68,7 @@ help:
 COVERAGE_DIR ?= coverage
 PODMAN ?= $(if $(CONTAINER_HOST),podman-remote,podman)
 # renovate: datasource=docker depName=docker.io/library/python
-PYTHON_IMAGE ?= docker.io/library/python:3.14-slim@sha256:f3d1b3b11fed1a3d1fc88077167677b3114ae18b002b46649edb6ea67b7a756f
+PYTHON_IMAGE ?= docker.io/library/python:3.14-slim@sha256:6d1ef73b35eb9aa9e2e268517bc82e2e8ec7a74dbac397b46c70b020331084d0
 # renovate: datasource=docker depName=docker.io/kcov/kcov
 KCOV_IMAGE ?= docker.io/kcov/kcov:latest@sha256:c19d92794ffe8075850a48c186aa7911d17a807fc70865e9a4e7fb6e8e6308a7
 # The shell scripts coverage measures, found rather than listed, so a new
