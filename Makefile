@@ -70,7 +70,7 @@ PODMAN ?= $(if $(CONTAINER_HOST),podman-remote,podman)
 # renovate: datasource=docker depName=docker.io/library/python
 PYTHON_IMAGE ?= docker.io/library/python:3.14-slim@sha256:6d1ef73b35eb9aa9e2e268517bc82e2e8ec7a74dbac397b46c70b020331084d0
 # renovate: datasource=docker depName=docker.io/kcov/kcov
-KCOV_IMAGE ?= docker.io/kcov/kcov:latest@sha256:c19d92794ffe8075850a48c186aa7911d17a807fc70865e9a4e7fb6e8e6308a7
+KCOV_IMAGE ?= docker.io/kcov/kcov:latest@sha256:be3c5714a26cb13015c50a26999916cbc8c761a3d17dfe5f2123fe32db3b76f0
 # The shell scripts coverage measures, found rather than listed, so a new
 # one is held to 100% the moment it exists: every file git would commit
 # (tracked, plus new ones not ignored) that ends in .sh or .bash, or whose
